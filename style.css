@@ -1,0 +1,213 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", Arial, sans-serif;
+  line-height: 1.6;
+  background: #f7f8fc;
+  color: #222;
+  padding-bottom: 60px;
+}
+
+/* ----------- Header ----------- */
+.site-header {
+  background: #1a1a40;
+  color: #fff;
+  padding: 15px 0;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+}
+
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo a {
+  color: #fff;
+  font-size: 1.5rem;
+  text-decoration: none;
+  font-weight: 700;
+  letter-spacing: 1px;
+  transition: color 0.3s;
+}
+
+.logo a:hover {
+  color: #00d4ff;
+}
+
+/* ----------- Navigation ----------- */
+.site-nav a {
+  color: #fff;
+  text-decoration: none;
+  margin-left: 20px;
+  font-weight: 600;
+  transition: color 0.3s, transform 0.2s;
+}
+
+.site-nav a:hover {
+  color: #00d4ff;
+  transform: translateY(-2px);
+}
+
+/* ----------- Main Content ----------- */
+table {
+  width: 90%;
+  max-width: 900px;
+  margin: 20px auto;
+}
+
+table img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  border: 3px solid #1a1a40;
+  object-fit: cover;
+  margin-right: 20px;
+}
+
+h1, h2, h3 {
+  text-align: center;
+  color: #1a1a40;
+  margin: 15px 0;
+}
+
+p {
+  text-align: center;
+  width: 90%;
+  max-width: 800px;
+  margin: 10px auto;
+  font-size: 1rem;
+  color: #333;
+}
+
+/* ----------- Lists ----------- */
+ul, ol {
+  width: 80%;
+  max-width: 700px;
+  margin: 10px auto 20px auto;
+  font-size: 1rem;
+  color: #333;
+}
+
+li {
+  margin-bottom: 8px;
+}
+
+/* ----------- Skill Table ----------- */
+table[border] {
+  border: 2px solid #1a1a40;
+  border-collapse: collapse;
+  margin: 20px auto;
+  background: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+table[border] td {
+  border: 1px solid #ddd;
+  padding: 10px;
+}
+
+td table {
+  width: 100%;
+}
+
+td table td {
+  border: none;
+  text-align: center;
+}
+
+td table td:first-child {
+  text-align: left;
+  font-weight: 600;
+}
+
+/* ----------- Article Section ----------- */
+article {
+  background: #fff;
+  width: 90%;
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+article h1 {
+  color: #1a1a40;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+article ol {
+  padding-left: 30px;
+}
+
+article footer {
+  margin-top: 20px;
+  text-align: center;
+  font-size: 0.9rem;
+  color: #666;
+}
+
+/* ----------- Horizontal Rules ----------- */
+hr {
+  width: 90%;
+  max-width: 800px;
+  border: none;
+  height: 2px;
+  background: #1a1a40;
+  margin: 25px auto;
+  border-radius: 10px;
+}
+
+/* ----------- Image Section ----------- */
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+/* ----------- Responsive Design ----------- */
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .site-nav a {
+    display: block;
+    margin: 10px 0;
+  }
+
+  table {
+    display: block;
+    overflow-x: auto;
+  }
+
+  table img {
+    margin: 0 auto 15px auto;
+  }
+
+  td {
+    display: block;
+    width: 100%;
+  }
+}
+
+@media (max-width: 500px) {
+  body {
+    font-size: 15px;
+  }
+
+  .logo a {
+    font-size: 1.2rem;
+  }
+}
